@@ -1,12 +1,13 @@
 import PagesMetaHead from '../components/PagesMetaHead';
+import ShowcaseGrid from '../components/projects/ShowcaseGrid';
 
 function Recruteur() {
 	return (
 		<div className="page-wrap">
 			<PagesMetaHead
 				title="Parcours Recruteur | Johann Lacroix"
-				description="Parcours recruteur de Johann Lacroix: gestion de projet digital, SEO et coordination web."
-				keywords="parcours recruteur, chef de projet digital, seo, coordination web"
+				description="Chef de projet digital et fonctionnel : besoins métier, coordination, développement web, tests et accompagnement utilisateurs."
+				keywords="parcours recruteur, chef de projet digital, chef de projet fonctionnel, coordination, tests fonctionnels"
 			/>
 
 			<section className="section-space">
@@ -14,90 +15,99 @@ function Recruteur() {
 					Parcours recruteur
 				</p>
 				<h1 className="h1-display mt-4">
-					Un profil hybride pour faire avancer les projets web
+					Un profil pour faire avancer les projets digitaux et applicatifs
 				</h1>
 				<p className="body-copy mt-8">
-					Je combine gestion de projet digital, SEO et culture web
-					operationnelle. Mon role : transformer les besoins en plan d&apos;action
-					clair, coordonner les parties prenantes et suivre l&apos;execution jusqu&apos;au
-					resultat.
+					Je fais le lien entre les besoins métier, les utilisateurs et les
+					équipes techniques. Clarification d&apos;une demande, coordination,
+					contribution au développement, tests fonctionnels et accompagnement
+					à la prise en main : mon rôle est de faire avancer concrètement les
+					projets, au-delà de la seule création de sites.
 				</p>
 			</section>
 
 			<section className="section-space section-divider">
-				<h2 className="h2-display">
-					Parcours
-				</h2>
+				<h2 className="h2-display">Parcours</h2>
 				<p className="body-copy mt-6">
-					Mon parcours s&apos;est construit sur des projets concrets avec une
-					montee progressive en responsabilite. Symabat est le projet avec
-					lequel j&apos;ai demarre la gestion de projet digital et que je continue
-					a piloter aujourd&apos;hui dans une logique d&apos;amelioration continue.
+					Mon parcours s&apos;est construit sur des projets concrets, en
+					communication, en logistique puis sur des missions digitales et
+					fonctionnelles. Symabat, Kapsloc et les outils en cours
+					(Opti-Trajet, DayOrga, TermOS) illustrent ce lien entre cadrage,
+					réalisation et suivi.
 				</p>
 				<div className="mt-8 card-soft">
 					<p className="font-general-medium text-xl text-ternary-dark dark:text-primary-light">
-						Kapsloc - missions de gestion de projet digital (freelance)
+						Kapsloc / Symabat — missions digitales et fonctionnelles
 					</p>
 					<p className="mt-3 leading-8 text-gray-700 dark:text-gray-200">
-						Intervention en environnement client sur le pilotage de projets
-						web, la coordination avec les interlocuteurs metier, le suivi
-						technique et le deploiement. Certains projets, dont Symabat, sont
-						realises dans ce cadre professionnel.
+						Clarification des besoins, propositions de solutions,
+						priorisation, coordination des prestataires et suivi client.
+						Contribution majeure au développement de deux sites, tests
+						fonctionnels, configuration et présentation de CMS (Strapi,
+						Sanity) aux clients, avec guides utilisateurs.
+					</p>
+				</div>
+				<div className="mt-6 card-soft">
+					<p className="font-general-medium text-xl text-ternary-dark dark:text-primary-light">
+						Centrale nucléaire du Blayais (EDF) — application de tickets de
+						maintenance
+					</p>
+					<p className="mt-3 leading-8 text-gray-700 dark:text-gray-200">
+						Contribution sous encadrement technique à une application de
+						tickets de maintenance : démonstrations et recueil des besoins
+						utilisateurs.{' '}
+						<a
+							href="https://www.edf.fr/centrale-nucleaire-blayais"
+							target="_blank"
+							rel="noopener noreferrer"
+							className="text-blue-600 hover:underline"
+						>
+							Site EDF — Centrale du Blayais
+						</a>
+					</p>
+				</div>
+				<div className="mt-6 card-soft">
+					<p className="font-general-medium text-xl text-ternary-dark dark:text-primary-light">
+						Magequip — logistique et processus
+					</p>
+					<p className="mt-3 leading-8 text-gray-700 dark:text-gray-200">
+						Expérience opérationnelle en commandes, stocks et expéditions,
+						avec amélioration des données et des processus dans Sage.
 					</p>
 				</div>
 			</section>
 
 			<section className="section-space section-divider">
-				<h2 className="h2-display">
-					Competences
-				</h2>
+				<h2 className="h2-display">Compétences</h2>
 				<div className="mt-8 card-soft">
 					<ul className="grid gap-3 leading-8 text-gray-700 dark:text-gray-200">
 						<li>
-							Gestion de projet digital : cadrage, priorisation et suivi
+							Coordination fonctionnelle : besoins métier, priorisation et
+							suivi
 						</li>
-						<li>SEO : structuration de pages et optimisation de contenus</li>
-						<li>Coordination : lien entre metier, contenu et execution web</li>
 						<li>
-							Analyse et recommandation : actions claires orientees valeur
+							Développement web, contenus et SEO : contribution concrète à la
+							réalisation
+						</li>
+						<li>Tests fonctionnels et coordination des intervenants</li>
+						<li>
+							Accompagnement utilisateurs : démonstrations, CMS et guides de
+							prise en main
 						</li>
 					</ul>
 				</div>
 			</section>
 
-			<section className="section-space section-divider">
-				<h2 className="h2-display">
-					Projets
-				</h2>
-				<div className="mt-10 grid gap-6">
-					<div className="card-highlight">
-						<p className="font-general-medium text-xl text-ternary-dark dark:text-primary-light">
-							Symabat (projet principal)
-						</p>
-						<p className="mt-3 leading-8 text-gray-700 dark:text-gray-200">
-							Pilotage global dans la duree : structuration, SEO, contenu,
-							maintenance et evolution continue.
-						</p>
-					</div>
-					<div className="card-soft">
-						<p className="font-general-medium text-xl text-ternary-dark dark:text-primary-light">
-							dromarwahab.com
-						</p>
-						<p className="mt-3 leading-8 text-gray-700 dark:text-gray-200">
-							Clarification du positionnement, organisation des pages et
-							optimisation de la lisibilite.
-						</p>
-					</div>
-				</div>
-			</section>
+			<ShowcaseGrid
+				title="Projets"
+				intro="Clients, missions et projets professionnels en cours, présentés avec le besoin et mon rôle."
+			/>
 
 			<section className="section-space section-divider">
-				<h2 className="h2-display">
-					Posture collaborateur
-				</h2>
+				<h2 className="h2-display">Posture collaborateur</h2>
 				<p className="body-copy mt-6">
-					Je privilegie la clarte, la fiabilite et une communication simple.
-					J&apos;aime travailler en equipe, garder le cap sur les priorites et
+					Je privilégie la clarté, la fiabilité et une communication simple.
+					J&apos;aime travailler en équipe, garder le cap sur les priorités et
 					faire avancer les projets sans complexifier inutilement.
 				</p>
 				<div className="mt-8 flex flex-col sm:flex-row gap-4">

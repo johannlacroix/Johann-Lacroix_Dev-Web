@@ -40,7 +40,7 @@ a {
 	}
 
 	.h1-display {
-		@apply font-general-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] text-slate-900 tracking-tight;
+		@apply font-general-bold text-[2.35rem] sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.05] text-slate-900 tracking-tight;
 	}
 
 	.h2-display {
@@ -76,7 +76,7 @@ a {
 	}
 
 	.hero-subtitle {
-		@apply mt-4 text-base sm:text-lg font-general-medium text-slate-500 max-w-[37.5rem];
+		@apply mt-4 text-base sm:text-lg font-general-medium text-slate-500 max-w-[42rem] leading-relaxed;
 	}
 }
 

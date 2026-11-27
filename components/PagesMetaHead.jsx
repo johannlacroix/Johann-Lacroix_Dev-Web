@@ -12,15 +12,22 @@ function PagesMetaHead({ title, keywords, description }) {
 			<meta charSet="utf-8" />
 			<link rel="icon" href="/favicon.ico" />
 			<title>{title}</title>
+			<meta property="og:title" content={title} />
+			<meta property="og:description" content={description} />
+			<meta property="og:type" content="website" />
+			<meta name="twitter:card" content="summary" />
+			<meta name="twitter:title" content={title} />
+			<meta name="twitter:description" content={description} />
 		</Head>
 	);
 }
 
 PagesMetaHead.defaultProps = {
-	title: 'Johann Lacroix | Chef de projet digital',
-	keywords: 'chef de projet digital, seo, coordination web',
+	title: 'Johann Lacroix | Chef de projet digital et fonctionnel',
+	keywords:
+		'chef de projet digital, chef de projet fonctionnel, besoins métier, coordination, développement web, tests fonctionnels, accompagnement utilisateurs',
 	description:
-		'Portfolio professionnel de Johann Lacroix, chef de projet digital et SEO.',
+		'Projets digitaux et fonctionnels : besoins métier, coordination, développement web, tests et accompagnement utilisateurs. Découvrez le parcours et les réalisations de Johann Lacroix.',
 };
 
 export default PagesMetaHead;
